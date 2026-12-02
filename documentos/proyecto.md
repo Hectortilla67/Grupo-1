@@ -11,3 +11,7 @@ En este apartado se desarrollará el contenido principal del proyecto.
 ## Conclusiones
 
 En este apartado se expondrán los resultados y las conclusiones obtenidas.
+
+## Autores
+
+Este proyecto esta hecho por Hector, Hadi, Renato.
