@@ -1,31 +1,31 @@
-# PROYECTO DE CLASE
+PROYECTO DE AULA VIRTUAL
 
-**Estado:** En desarrollo
+Estado: En desarrollo
 
-## 1. Descripción del proyecto
+1. Descripción del proyecto
 
-En este repositorio se organizará y desarrollará nuestro proyecto de clase. Aquí reuniremos toda la información, documentación y recursos necesarios para realizar el trabajo de forma colaborativa.
+El objetivo de este proyecto es diseñar y crear un aula virtual que permita organizar los contenidos educativos y facilitar la comunicación y el aprendizaje entre profesores y alumnos.
 
-## 2. Integrantes
+El aula virtual contará con diferentes espacios para asignaturas, materiales, actividades, tareas y evaluaciones.
 
-- Hèctor
-- Hadi
-- Renato
+2. Integrantes
+Hèctor
+Hadi
+Renato
+3. Apartados del proyecto
+Introducción: presentación y objetivos del proyecto.
+Análisis: necesidades y características del aula virtual.
+Diseño: estructura, organización y funcionamiento del aula.
+Implementación: configuración y creación de los diferentes espacios.
+Conclusiones: resultados y valoración del proyecto.
+4. Organización del trabajo
 
-## 3. Apartados del proyecto
+El trabajo se repartirá entre los tres integrantes. Cada persona colaborará en diferentes tareas relacionadas con el diseño, la configuración y la documentación del aula virtual.
 
-- Introducción
-- Medio
-- Conclusiones
+5. Tareas pendientes
 
-## 4. Organización del trabajo
+Consulta el archivo tareas/PENDIENTE.md para conocer las tareas que todavía quedan por realizar.
 
-El trabajo se repartirá entre los tres integrantes. Cada persona será responsable de diferentes tareas y podrá colaborar en los distintos apartados del proyecto.
+6. Recursos
 
-## 5. Tareas pendientes
-
-Consulta el archivo `tareas/PENDIENTE.md` para conocer las tareas que todavía quedan por realizar.
-
-## 6. Recursos
-
-En esta sección se añadirán documentos, enlaces y otros recursos útiles para desarrollar el proyecto.
+En la carpeta recursos/ se guardarán imágenes, enlaces, documentación y otros materiales necesarios para desarrollar el proyecto.
