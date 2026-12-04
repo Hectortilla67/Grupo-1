@@ -14,3 +14,6 @@ Configurar la red local del aula digital para que los ordenadores puedan conecta
 
 ## Verificación
 Se realizarán pruebas de conexión en varios equipos para comprobar que reciben una dirección IP y tienen acceso a la red.
+
+## Verificación final
+Se documentan las pruebas de conectividad para comprobar que los equipos del aula reciben correctamente la configuración de red.
